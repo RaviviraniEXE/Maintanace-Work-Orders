@@ -3,3 +3,4 @@ raw_data/
 .vscode/
 .ipynb_checkpoints/
 __pycache__/
+gold_corpus_process/
