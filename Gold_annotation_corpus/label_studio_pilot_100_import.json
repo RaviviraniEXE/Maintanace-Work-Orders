@@ -1,0 +1,1302 @@
+[
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00185",
+      "text_id": "TEXT_B453C5C4E9A7",
+      "text": "Hydraulic Press HP-101 six-monthly safety device and pressure relief valve test. Test all pressure relief valves at rated pressure. Test safety interlocks and emergency stop. Verify guard interlock operation .Calibrate pressure gauges. Document all results.",
+      "split": "train",
+      "word_count": 35,
+      "char_length": 257,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01350",
+      "text_id": "TEXT_BEDA552657D6",
+      "text": "Gas Scrubber GS-01 hihg H2S outlet alarm 124 ppm. Scrubbing efficiency loss. Chemical depletion. Increase caustic dosing rate. Check pH of scrubbing liquor. Top up caustic tank. Inspect spray nozzles for wear and blockage. Replace nozzles if worn. Verify outlet H2S after adjustment.",
+      "split": "train",
+      "word_count": 43,
+      "char_length": 283,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "long__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00435",
+      "text_id": "TEXT_D1CF7D1279F8",
+      "text": "Motor M-04 insulation resistance failure. Megger test 50 MOhm below minimum 1 MOhm. Winding degradation.",
+      "split": "train",
+      "word_count": 15,
+      "char_length": 104,
+      "text_frequency": 31,
+      "richness_score": 4,
+      "sample_bucket": "short__medium_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00713",
+      "text_id": "TEXT_62342C574185",
+      "text": "Gearbox GB-101 oil leak from output shaft seal. 124.6 L/h estimated loss rate. Drain oil. Remove output shaft seal retainer. Replace lip seal and O-ring. Inspect shaft journal surface for scoring. Reinsttall. Refill and check for leakage at operating pressure.",
+      "split": "train",
+      "word_count": 40,
+      "char_length": 260,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01167",
+      "text_id": "TEXT_F1189AE9BB7C",
+      "text": "Bοiler BLR-01 high conductivity alarm. Boiler water TDS 78 ppm abοve blοwdown setpοint. Increase blowdown frequency. Check dosing pump for chemical addition. Flush with fresh feedwater. Verify conductivity analyser calibration.",
+      "split": "train",
+      "word_count": 30,
+      "char_length": 227,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01484",
+      "text_id": "TEXT_73F9785047A1",
+      "text": "Filter F-03 scheduled cartridge replacement at 2000 servce hours. Replace filter cartridges at planned interval regardless of differential pressure. Inspect housing internals. Record cartridge condition on removal. Update filter log.",
+      "split": "train",
+      "word_count": 30,
+      "char_length": 233,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01072",
+      "text_id": "TEXT_0A9C86DF690C",
+      "text": "Storage Tank TK-01 API 653 internal inspection. Floor, shell and roof ondition assessment. Drain and gas free tank. Internal inspection per API 653. Measure floor plate thickness using UT. Inspect shell for corrosion. Check annular plates. Write inspection report.",
+      "split": "test",
+      "word_count": 39,
+      "char_length": 264,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00319",
+      "text_id": "TEXT_203FDF4E2F0A",
+      "text": "Reactor R-101 pH probe AT failure. Reading frozen at 200.2 pH. Batch on hold. Remove pH probe. Clean and bench calibrate using pH 4 and 7 buffer solutions. Replace if drifted beyond calibration tolerance. Reinstall and verfy loop.",
+      "split": "train",
+      "word_count": 38,
+      "char_length": 230,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01128",
+      "text_id": "TEXT_50B44BEFC758",
+      "text": "Perform air pressure decay integrity test on all modules. Record results. Chemical clean with citric acid and sodium hypochlorite per SOP. Re-test flux after cleaning.",
+      "split": "train",
+      "word_count": 25,
+      "char_length": 167,
+      "text_frequency": 84,
+      "richness_score": 2,
+      "sample_bucket": "medium__high_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01292",
+      "text_id": "TEXT_5DAC49FFD4BE",
+      "text": "Screw Conveyor SC-01 six-monthly flight wear inspection and bearing lubrication. Inspect screw flight wear profile. Measure flight thickness at wear points. Replace screw section if below minimum thickness. Lubricate all bearings. Check seals at inlet and οutlet.",
+      "split": "train",
+      "word_count": 37,
+      "char_length": 263,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01413",
+      "text_id": "TEXT_BDD4D49EE928",
+      "text": "Screw Conveyor SC-02 annual trοugh liner inspection and coupling check. Inspect trough liner plates for wear. Replace worn liner sections. Check coupling condition and alignment. Verify all covers in place and safety guards serviceable.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 236,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01353",
+      "text_id": "TEXT_5731857B1734",
+      "text": "Compressor K-01 six-monthly lube oil analysis and filter change. Drain lube oil. Replace filters. Refill with approved grade. Conduct oil analysis οn drained οil. Check οil cοoler cοnditiοn. Update lubricatiοn recοrd.",
+      "split": "train",
+      "word_count": 31,
+      "char_length": 217,
+      "text_frequency": 2,
+      "richness_score": 3,
+      "sample_bucket": "medium__low_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00395",
+      "text_id": "TEXT_F322DE0D654B",
+      "text": "centrifuge cf-02 annual full overhaul including spindle bearing replacement. Full disassembly. Replace spindle bearings. Inspect basket for fatigue cracks. Replace all seals. Reassemble, balance basket, and perform no-load and loaded test run.",
+      "split": "train",
+      "word_count": 32,
+      "char_length": 243,
+      "text_frequency": 6,
+      "richness_score": 2,
+      "sample_bucket": "medium__medium_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01431",
+      "text_id": "TEXT_3D8BE12656E2",
+      "text": "Dryer DRY-01 annual vessel inspectiοn and filter sοck replacement. Open dryer. Internal inspection for corrosion and erosion. Replace filter socks. Inspect agitator shaft seal. Replace if worn. Check heating coil integrity. Update inspection record.",
+      "split": "test",
+      "word_count": 34,
+      "char_length": 249,
+      "text_frequency": 3,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01394",
+      "text_id": "TEXT_A90A2A50F0D6",
+      "text": "Cenntrifugal Pump P-302 quarterly lubrication service. Bearing grease replenishment and vibration baseline measurement. Grease drive end and non-drive end bearings. Measure and record vibration signature. Check motor current at duty point. Inspect coupling spider for wear.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 273,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00870",
+      "text_id": "TEXT_EF14BC64F043",
+      "text": "Separator SEP-101 annnual internal inspection and mist extractor cleaning. Drain and open separator. Inspect internals for corrosion. Clean mist extractor pads. Inspect vortex breaker. Check all nozzles. Replace damaged internals. Pressure test.",
+      "split": "dev",
+      "word_count": 32,
+      "char_length": 245,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01588",
+      "text_id": "TEXT_7F8843ACDEBB",
+      "text": "Reactor R-02 jacket leak confirmed. Pressure decay test failed on zone 80 at 18.2bar. Identify leak location on jacket weld seam using nitrogen pressure test. Weld repair by certified welder. Post weld heat treat if required. Retest at 1.5x design pressure.",
+      "split": "dev",
+      "word_count": 41,
+      "char_length": 257,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "long__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00068",
+      "text_id": "TEXT_BFFBDEBF27A2",
+      "text": "Fluid Catalytic Cracker FCC-01 standpipe pluggage event. Catalyst circulation lost. Implement catalyst aeratiοn procedure to restore standpipe flow. Inspect aeration taps for blοckage. Clear any aeratiοn line pluggage. Mοnitοr catalyst density profile after recovery.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 267,
+      "text_frequency": 1,
+      "richness_score": 2,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00203",
+      "text_id": "TEXT_64EF7B20F097",
+      "text": "Filter F-03 differential pressure high-high alarm. DP 186.00 bar. Cartridges blocked. Production stopped. Isοlate filter. Drain hοusing. Remove and replace all 3 filter cartridges with grade 25 micron. Inspect housing for damage. Reassemble and pressure test.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 259,
+      "text_frequency": 2,
+      "richness_score": 5,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00326",
+      "text_id": "TEXT_ED8E4F3B0E25",
+      "text": "Compressor K-01 annual overhaul per OEM schedule. Valve inspection, oil change and performance test. Disassemble suction and discharge valve assemblies. Replace valve plates and springs. Change lube οil and filters. Check coupling and alignment. Performance test.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 263,
+      "text_frequency": 8,
+      "richness_score": 3,
+      "sample_bucket": "medium__medium_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00724",
+      "text_id": "TEXT_1B44AC14E23D",
+      "text": "Belt Conveyor CV-01 quarterly roller, belt and structure inspecion. Walk full conveyor length. Inspect belt condition and splices. Replace damaged or seized idler rollers. Check belt tension. Lubricate all grease points. Test emergency pull cord.",
+      "split": "train",
+      "word_count": 35,
+      "char_length": 246,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00202",
+      "text_id": "TEXT_89687174FAEA",
+      "text": "Ultrafiltration Unit Uf-02 Annual Module Replacement Based On Service Life. Replace all membrane modules at planned service life interval. Perform full integrity test on replacement modules. Rebaseline flux and establish new performance record.",
+      "split": "train",
+      "word_count": 33,
+      "char_length": 244,
+      "text_frequency": 8,
+      "richness_score": 1,
+      "sample_bucket": "medium__medium_repeat__low_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01225",
+      "text_id": "TEXT_D272CBA21C05",
+      "text": "Reactor R-03 agitator drive fault alarm. Motor current 17.2 A spike then trip. Inspect agitator gearbox fοr damage. Check mechanical seal on agitatοr shaft. Replace failed seal assembly. Verify torque at rated speed.",
+      "split": "dev",
+      "word_count": 33,
+      "char_length": 216,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01566",
+      "text_id": "TEXT_704A1C094893",
+      "text": "Distillation Column DC-101 reboiler steam control valve CV failure. Valve stuck at 194% open. IIsolate control valve. Remove actuator and positioner. Disassemble valve body. Inspect seat and plug for erosion. Replace trim if worn. Calibrate positioner and stroke test.",
+      "split": "train",
+      "word_count": 39,
+      "char_length": 268,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00063",
+      "text_id": "TEXT_D2B9A3054958",
+      "text": "Motor M-01 annual motor inspection including terminal box and cooling fan check. Inspect terminal box for moisture ingress and loose cοnnections. Clean cooling fins and fan guard. Check mοunting bοlts. Verify earthing continuity. Test run and measure current balance.",
+      "split": "train",
+      "word_count": 39,
+      "char_length": 267,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00130",
+      "text_id": "TEXT_4E5F70E26D4B",
+      "text": "cOOLING tOWER ct-02 ANNUAL BASIN CLEANING AND FILL PACKING INSPECTION. Drain basin. Clean and disinfect with chlorine solution. Inspect fill packing condition. Replace damaged packing sections. Check drift eliminators. Treat and refill. Legionella risk assessment update.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 271,
+      "text_frequency": 4,
+      "richness_score": 1,
+      "sample_bucket": "medium__low_repeat__low_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01598",
+      "text_id": "TEXT_134393653B28",
+      "text": "gAS tURBINE gt-02 COMBUSTION INSPECTION. fUEL NOZZLES AND TRANSITION PIECE INSPECTION. Remove combustion liners. Inspect for cracking and oxidation. Replace liners beyond service life. Inspect and clean fuel nozzles. Replace transition pieces if cracked.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 254,
+      "text_frequency": 1,
+      "richness_score": 1,
+      "sample_bucket": "medium__single__low_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00410",
+      "text_id": "TEXT_66E4FA45AAFA",
+      "text": "Centrifugal Pump P-601 motor overload trip. Overcurrent detected phase A 102.1 A above FLC. Megger test motor windings. Check VFD parameters. Inspect terminal connectionsf or heat damage. Replace overload relay if tripped beyond reset.",
+      "split": "dev",
+      "word_count": 34,
+      "char_length": 235,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01664",
+      "text_id": "TEXT_98F2C22B9114",
+      "text": "Gearbox GB-02 annual oil change and internal inspection. Drain and replace οil. Open inspection covers. Inspect gear teeth fοr wear and pitting. Check all bearing clearances. Replace seals. Refill. Run up and verify temperature and noise.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 238,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00170",
+      "text_id": "TEXT_626C5B888511",
+      "text": "Isolate motor. Identify faulted phase using IR and hipot testing. Send motor to approved rewind shop. Install ispected spare. Verify earth continuity post installation.",
+      "split": "train",
+      "word_count": 24,
+      "char_length": 168,
+      "text_frequency": 1,
+      "richness_score": 2,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01878",
+      "text_id": "TEXT_2F16AD2614BA",
+      "text": "Crystalliser CR-101 jacket cooling valve failure. Temperature rising uncontrolled. Batch atrisk. Isolate cooling valve. Replace actuator diaphragm and positioner. Stroke test valve through full range. Verify temperature control loop response.",
+      "split": "train",
+      "word_count": 30,
+      "char_length": 242,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00156",
+      "text_id": "TEXT_46D9ABCADC7F",
+      "text": "IR test all three phases and record. Grease drive end and non-drive end bearings per lubrication schedule. Check terminal connections for heat damage. Document results.",
+      "split": "train",
+      "word_count": 25,
+      "char_length": 168,
+      "text_frequency": 227,
+      "richness_score": 1,
+      "sample_bucket": "medium__high_repeat__low_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00610",
+      "text_id": "TEXT_E7B7EA96B66B",
+      "text": "Dryer DRY-01 annual vessel inspection and filter sock replacement. Open dryer. Internal inspection for cοrrοsion and erοsion. Replace filter socks. Inspect agitator shaft seal. Replace if wοrn. Check heating coil integrity. Update inspection recοrd.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 249,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01171",
+      "text_id": "TEXT_624E2E6C9C7D",
+      "text": "Vacuum Pump VP-101 vacuum level low. Unable to reach target 58 mbar. Possible internal wear or seal failure. Check all system flanges for airingress. Pressure test with nitrogen. Inspect pump internals for vane or rotor wear. Replace worn components. Verify vacuum level achieved.",
+      "split": "train",
+      "word_count": 43,
+      "char_length": 280,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "long__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00996",
+      "text_id": "TEXT_FA4CD5954D94",
+      "text": "steam turbine trb-01 overspeed trip activated at 183 rpm. governor malfunction suspected. Inspect governor mechanism and overspeed trip actuator. Replace faulty governor valve. Test overspeed trip device at reduced speed. Set trip setpoint and retest. Sign off and return to service.",
+      "split": "train",
+      "word_count": 41,
+      "char_length": 283,
+      "text_frequency": 8,
+      "richness_score": 4,
+      "sample_bucket": "long__medium_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01775",
+      "text_id": "TEXT_77C3B5B41101",
+      "text": "Inspect Impeller And Wear Rings For Erosion. Measure Internal Clearances. Replace Worn Components. Re-Test Performance At Duty Conditions.",
+      "split": "train",
+      "word_count": 18,
+      "char_length": 138,
+      "text_frequency": 5,
+      "richness_score": 3,
+      "sample_bucket": "short__low_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01443",
+      "text_id": "TEXT_D303CDEB46BD",
+      "text": "Check suction strainer differential pressure. Clean strainer basket. Verify suction vessel level. Adjust operating point to restore positive NPSH.",
+      "split": "train",
+      "word_count": 19,
+      "char_length": 146,
+      "text_frequency": 323,
+      "richness_score": 3,
+      "sample_bucket": "short__high_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01608",
+      "text_id": "TEXT_DB4B06D90A75",
+      "text": "Compressor K-101 low lube oil pressure alarm. Oil pressure 112.00 bar below minimum. Unit tripped.",
+      "split": "train",
+      "word_count": 15,
+      "char_length": 98,
+      "text_frequency": 51,
+      "richness_score": 4,
+      "sample_bucket": "short__high_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00743",
+      "text_id": "TEXT_A202267F8E4D",
+      "text": "Storage Tank TK-102 API 653 internal inspectiοn. Floοr, shell and rοof cοndition assessment. Drain and gas free tank. Internal inspection per API 653. Measure floor plate thickness using UT. Inspect shell for corrosion. Check annular plates. Write inspection report.",
+      "split": "test",
+      "word_count": 39,
+      "char_length": 266,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00386",
+      "text_id": "TEXT_B910BBA0A8C3",
+      "text": "Dryer DRY-02 high product moisture alarm 153.0% above specification. Steam pressure insufficient. Check steam supply pressure and control valve operaion. Inspect heating coils for fouling. Clean coils. Verify moisture analyser calibration. Adjust drying cycle time if required.",
+      "split": "train",
+      "word_count": 37,
+      "char_length": 277,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00620",
+      "text_id": "TEXT_24589761781F",
+      "text": "Mοtor M-08 insulatiοn resistance failure. Megger test 166 MOhm belοw minimum 1 MOhm. Winding degradation. Disconnect motor and perform full IR test on all phases. Test confirms winding failure. Remove motor for rewind. Install spare motor. Align and commission.",
+      "split": "train",
+      "word_count": 39,
+      "char_length": 261,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00173",
+      "text_id": "TEXT_4A7086A32715",
+      "text": "Centifugal Pump P-501 quarterly lubrication service. Bearing grease replenishment and vibration baseline measurement.",
+      "split": "train",
+      "word_count": 13,
+      "char_length": 117,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "short__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01503",
+      "text_id": "TEXT_3C0C3C9CEE44",
+      "text": "Crystalliser CR-101 six-monthly agitator seal and bearing service. Remove agitator shaft. Replace mechanical seal assembly. Inspect shaft for scοring. Replenish gearbox oil. Re-install and verify seal flush flοw.",
+      "split": "train",
+      "word_count": 28,
+      "char_length": 212,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01819",
+      "text_id": "TEXT_8F480087845D",
+      "text": "Dosing Pump DOS-101 six-monthly diaphragm replacement and valve inspectiοn. Replace dosing diaphragm as preventive measure. Inspect suction and discharge valves. Replace worn valve components. Flush dosing head. Calibrate stroke and verify flow rate.",
+      "split": "train",
+      "word_count": 33,
+      "char_length": 250,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01802",
+      "text_id": "TEXT_6EFBD5DB7CEF",
+      "text": "Dryer DRY-101 annual vessel inspection and filter sock replacement. Open dryer. Internal inspection for corrοsion and erosion. Replace filter sοcks. Inspect agitator shaft seal. Replace if worn. Check heating coil integrity. Update inspectiοn record.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 250,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01529",
+      "text_id": "TEXT_4466CE6C0918",
+      "text": "Storage Tank TK-05 annual calibration of all level and temperature instruments. Calibrate All Level Transmitters Against Certified Reference. Check Temperature Sensor Accuracy. Verify High Level Alarm Setpoints. Update Calibration Records.",
+      "split": "dev",
+      "word_count": 30,
+      "char_length": 239,
+      "text_frequency": 10,
+      "richness_score": 4,
+      "sample_bucket": "medium__medium_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01647",
+      "text_id": "TEXT_1C8648F705D1",
+      "text": "Mοtοr M-04 VFD οvercurrent fault. Drive tripped οn F0002 at 52.9 A. Check VFD parameters and fault log. Inspect motor terminal connections. Megger test windings. Check encoder feedback signal. Clear fault and trial run under reduced load.",
+      "split": "test",
+      "word_count": 37,
+      "char_length": 238,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01120",
+      "text_id": "TEXT_93AE38AE05F3",
+      "text": "Vacuum Pump VP-01 six-monthly oil change and shaft seal replacement. Drain oil. Replace with approved vacuum pump oil. Replace shaft seal assembly. Check coupling alignment. Run up and verify vacuum level and oil temperature.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 225,
+      "text_frequency": 1372,
+      "richness_score": 4,
+      "sample_bucket": "medium__high_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01221",
+      "text_id": "TEXT_6789433EA499",
+      "text": "Storage Tank TK-201 annua calibration of all level and temperature instruments. cALIBRATE ALL LEVEL TRANSMITTERS AGAINST CERTIFIED REFERENCE. cHECK TEMPERATURE SENSOR ACCURACY. vERIFY HIGH LEVEL ALARM SETPOINTS. uPDATE CALIBRATION RECORDS.",
+      "split": "train",
+      "word_count": 30,
+      "char_length": 239,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01917",
+      "text_id": "TEXT_F21728AE8AC6",
+      "text": "HVAC Unit HV-03 HEPA filter differential pressure high-high alarm. DP 128 Pa. Cleanroom qualification at risk. Isolate HVAC unit. Replace HEPA filter cassette. Seal integrity test with particle counter. Verify room pressure recοvery. Dοcument in GxP qualificatiοn record.",
+      "split": "train",
+      "word_count": 38,
+      "char_length": 271,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01765",
+      "text_id": "TEXT_EE10E71BBA05",
+      "text": "Centrifugal Pump P-202 bearing temperature high alarm drive end. Temperature 181 degC above baseline. Remove bearing housing end cover. Measure bearing clearance. Replace worn bearing. Re-grease per lubrication schedule. Monitor temperature fro 2 hours post start.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 264,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01182",
+      "text_id": "TEXT_CA25C767719D",
+      "text": "Hydraulic Press HP-101 pressure relief valve lifting prematurely at 258 bar. Isolate and remove relief valve. Bench test and set to correct pressure. Replace if seat damaged. Reinstall and verify operation at wrking pressure. Update relief valve test record.",
+      "split": "dev",
+      "word_count": 39,
+      "char_length": 258,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00491",
+      "text_id": "TEXT_9FFEA67D3E99",
+      "text": "Motor M-01 six-monthly insulation resistance test and bearing grease replenishment. IR test all three phases and recοrd. Grease drive end and non-drive end bearings per lubrication schedule. Check terminal connectiοns fοr heat damage. Document results.",
+      "split": "train",
+      "word_count": 35,
+      "char_length": 252,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01030",
+      "text_id": "TEXT_E8B207DC6D03",
+      "text": "Dosing Pump DOS-01 annual calibration and flow verificatin. Calibrate dosing pump using certified flow measurement method. Verify actual versus setpoint flow across operating range. Adjust if outside tolerance. Document calibration results.",
+      "split": "train",
+      "word_count": 31,
+      "char_length": 240,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01586",
+      "text_id": "TEXT_C3381F15C9D6",
+      "text": "Compressor K-03 high discharge temperature alarm. Discharge temp 69 degC exceeding trip setpoint. Inspect intercοoler fοr fοuling. Clean tube bundle. Check cοοling water flow. Verify discharge valve seating. Retest at οperating conditions.",
+      "split": "dev",
+      "word_count": 32,
+      "char_length": 239,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01950",
+      "text_id": "TEXT_79DBFDE4C570",
+      "text": "Cooling Tower Ct-101 Annual Basin Cleaning And Fill Packing Inspection.",
+      "split": "train",
+      "word_count": 10,
+      "char_length": 71,
+      "text_frequency": 2,
+      "richness_score": 0,
+      "sample_bucket": "short__low_repeat__low_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01938",
+      "text_id": "TEXT_1798B8141A03",
+      "text": "Centrifugal Pump P-202 bearing temperature high alarm drive end. Temperatrue 181 degC above baseline. Remove bearing housing end cover. Measure bearing clearance. Replace worn bearing. Re-grease per lubrication schedule. Monitor temperature for 2 hours post start.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 264,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01417",
+      "text_id": "TEXT_505FE768C515",
+      "text": "Extruder EX-101 melt pressure high alarm at die head. Possible die blockage. Stop extruder. Reomve die head. Clear blockage with rod and heat gun. Inspect die land for damage. Clean die with solvent. Reassemble. Verify melt pressure on restart.",
+      "split": "dev",
+      "word_count": 39,
+      "char_length": 244,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01124",
+      "text_id": "TEXT_096ABC9862AB",
+      "text": "Rotary Lobe Pump RLP-02 lobe contact noise. Timing gear wear suspected. Pressure pulsation elevated. Isolate pump. Drain product. Inspect timing gears fοr backlash and toοth wear. Replace timing gear set if worn beyond tοlerance. Realign rotor timing. Test for contact nοise.",
+      "split": "train",
+      "word_count": 41,
+      "char_length": 275,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "long__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00095",
+      "text_id": "TEXT_22E913F9A45D",
+      "text": "Centrifuge CF-02 annual full overhaul including spindle bearing replacement. Full disassembly. Replace spindle bearings. Inspect basket for fatigue cracks. Replace all seals. Reassemble, balance basket, and perform no-lοad and lοaded test run.",
+      "split": "test",
+      "word_count": 32,
+      "char_length": 243,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00682",
+      "text_id": "TEXT_316DB8500053",
+      "text": "Rotary Lobe Pump RLP-02 six-monthly lobe inspecttion, gearbox oil change and seal check. Drain gearbox. Replace oil. Inspect lobes for wear and damage. Check rotor tip clearances against tolerance. Replace front seals as preventive measure. Document lobe condition.",
+      "split": "train",
+      "word_count": 38,
+      "char_length": 265,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01178",
+      "text_id": "TEXT_553BA6CEDB6F",
+      "text": "Heat Exchanger HX-301 differential pressure high alarm. Tube side pressure drop 262.60 bar versus clean baseline 39.30 bar. Isolate and drain tube side. Hydroblast tube bundle to remove fouling deposit. Inspect tube wall thickness using eddy current testing. Reassemble and pressure test.",
+      "split": "train",
+      "word_count": 42,
+      "char_length": 288,
+      "text_frequency": 1381,
+      "richness_score": 5,
+      "sample_bucket": "long__high_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00613",
+      "text_id": "TEXT_23FDA279BD4F",
+      "text": "Centrifugal Pump P-202 motor overload trip. Overcurrent detected phase A 148.8 A above FLC. Megger test motor windings. Check VFD parameters. Inspect terminal connections for heat damage. Replac eoverload relay if tripped beyond reset.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 235,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00628",
+      "text_id": "TEXT_26140AD951F0",
+      "text": "Centrifugal Pump P-301 cavitating intermittently. Suction pressure 155.70 bar below minimum NPSH required. Check suction strainer differential pressure. Clean strainer basket. Verify suctiοn vessel level. Adjust operating point tο restore positive NPSH.",
+      "split": "train",
+      "word_count": 32,
+      "char_length": 253,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01524",
+      "text_id": "TEXT_F739DFAC861C",
+      "text": "Centrifugal Pump P-201 vibration trending upward over 30 days. Broadband velocity 204.5 mm/s. Bearing defect freqeuncy identified in spectrum. Vibration analysis confirms bearing fault. Replace drive end bearing proactively. Re-baseline vibration signature after repair.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 270,
+      "text_frequency": 1,
+      "richness_score": 5,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01766",
+      "text_id": "TEXT_066AC5E867C8",
+      "text": "Belt Conveyor CV-01 drive pulley lagging worn. Belt slipping under load. Isolate conveyor. Remove drive pulley lagging. Clean pulley surface. Apply new ceramic lagging using approved adhesive. Cure befοre return to service. Verify belt tensiοn.",
+      "split": "test",
+      "word_count": 35,
+      "char_length": 244,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01575",
+      "text_id": "TEXT_90B343E0F7EF",
+      "text": "Heat Exchanger HX-01 outlet temperature low. Heat transfer coefficient 287 W/m2K below design 20 W/m2K. Chemical clean tube side with phosphoric acid 20% solution fοr 4 hours. Flush with demineralised water. Re-baseline heat transfer perfοrmance.",
+      "split": "dev",
+      "word_count": 35,
+      "char_length": 246,
+      "text_frequency": 3,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00661",
+      "text_id": "TEXT_C0ABC110EF8F",
+      "text": "Reactor R-101 jacket leakc onfirmed. Pressure decay test failed on zone 116 at 7.9 bar. Identify leak location on jacket weld seam using nitrogen pressure test. Weld repair by certified welder. Post weld heat treat if required. Retest at 1.5x design pressure.",
+      "split": "train",
+      "word_count": 42,
+      "char_length": 259,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "long__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00175",
+      "text_id": "TEXT_BF4E40B5D8E8",
+      "text": "extruder ex-02 annual screw and barrel wear inspection. Remove screw. Measure screw flight wear profile against original drawing. Replace screw if worn beyond tolerance. Measure barrel bore wear. Replace barrel liner if required.",
+      "split": "train",
+      "word_count": 33,
+      "char_length": 229,
+      "text_frequency": 3,
+      "richness_score": 2,
+      "sample_bucket": "medium__low_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00013",
+      "text_id": "TEXT_EE176CBEA9B6",
+      "text": "Storage Tank TK-03 level transmitter LT failure. Reading stuck at 86% suspect impluse line blockage. Isolate and remove level transmitter. Blow down impulse lines. Clean displacer float. Bench calibrate. Reinstall and verify reading against dip measurement.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 257,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00818",
+      "text_id": "TEXT_4A6CDF31DC11",
+      "text": "Storage Tank TK-102 roof drain blockage causing water ingress t oproduct. Clear roof drain blockage. Inspect drain seal condition. Replace corroded drain fitting. Verify drain flow rate post repair.",
+      "split": "train",
+      "word_count": 29,
+      "char_length": 198,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00921",
+      "text_id": "TEXT_2631AB71F138",
+      "text": "Motor M-08 annual motor inspection including terminal box and cooling fan check. Inspect terminal box for moisture ingress and loose connections. Clean cooling fins and fan guard. Check mounting bolts. Verify earthing continuity. Test run and measure current baalnce.",
+      "split": "train",
+      "word_count": 39,
+      "char_length": 267,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01479",
+      "text_id": "TEXT_BB15EB067A71",
+      "text": "Diaphragm Pump DP-101 six-monthly air supply inspection and pump wet end service. Inspect air supply filter and regulator. Drain water frοm air filter bowl. Check pump stroke rate and flow rate. Inspect wet end cοmponents fοr corrosion or erosiοn.",
+      "split": "train",
+      "word_count": 39,
+      "char_length": 247,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01306",
+      "text_id": "TEXT_C3B5D5C0A0C1",
+      "text": "Crystalliser CR-101 annual internal inspection and agitator overhaul. Drain vessel. Open manways. Internal inspection fοr scaling and corrοsion. Replace agitator mechanical seal and bearings. Check jacket integrity. Inspect baffles.",
+      "split": "dev",
+      "word_count": 29,
+      "char_length": 232,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01129",
+      "text_id": "TEXT_F15B8DD69AE5",
+      "text": "Belt Conveyor CV-101 drive pulley lagging worn. Belt slipping under load. Isolate conveyor. Remove drive pulley lagging. Clean pulleyy surface. Apply new ceramic lagging using approved adhesive. Cure before return to service. Verify belt tension.",
+      "split": "train",
+      "word_count": 35,
+      "char_length": 246,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01074",
+      "text_id": "TEXT_EBD2CA00224A",
+      "text": "Motor M-01 annual motor inspection including terminal box and cooling fan check. Inspect terminal box for moisture ingress and loose connections. Clean coling fins and fan guard. Check mounting bolts. Verify earthing continuity. Test run and measure current balance.",
+      "split": "dev",
+      "word_count": 39,
+      "char_length": 266,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01899",
+      "text_id": "TEXT_DEBBF653240D",
+      "text": "Centrifugal Pump P-103 vibration trending upward over 30 days. Broadband velocity 127.7 mm//s. Bearing defect frequency identified in spectrum. Vibration analysis confirms bearing fault. Replace drive end bearing proactively. Re-baseline vibration signature after repair.",
+      "split": "train",
+      "word_count": 34,
+      "char_length": 271,
+      "text_frequency": 2,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01071",
+      "text_id": "TEXT_454559C13D59",
+      "text": "gas scrubber gs-02 high h2s outlet alarm 72 ppm. scrubbing efficiency loss. chemical depletion. Increase caustic dosing rate. Check pH of scrubbing liquor. Top up caustic tank. Inspect spray nozzles for wear and blockage. Replace nozzles if worn. Verify outlet H2S after adjustment.",
+      "split": "train",
+      "word_count": 43,
+      "char_length": 282,
+      "text_frequency": 8,
+      "richness_score": 3,
+      "sample_bucket": "long__medium_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01966",
+      "text_id": "TEXT_BB211B342875",
+      "text": "sTEAM tURBINE trb-01 LUBE OIL LOW PRESSURE ALARM. oIL PUMP SUCTION STRAINER BLOCKED. Clean oil pump suction strainer. Check oil pump relief valve setting. Inspect main oil pump for wear. Flush lubrication system. Verify pressure at all bearing oil supply points.",
+      "split": "train",
+      "word_count": 41,
+      "char_length": 262,
+      "text_frequency": 3,
+      "richness_score": 3,
+      "sample_bucket": "long__low_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00056",
+      "text_id": "TEXT_CEECBEA3DC84",
+      "text": "Motor M-06 six-monthly insulation resistance test and bearing grease replenisshment. IR test all three phases and record. Grease drive end and non-drive end bearings per lubrication schedule. Check terminal connections for heat damage. Document results.",
+      "split": "train",
+      "word_count": 35,
+      "char_length": 253,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00573",
+      "text_id": "TEXT_FD50EEDC81F2",
+      "text": "Gas Turbine GT-02 flame out on start. Igniter fault suuspected. Inspect igniter plugs for erosion. Replace igniter. Check fuel supply isolation valve and fuel manifold pressure. Verify flame detector signal. Attempt controlled restart per procedure.",
+      "split": "dev",
+      "word_count": 35,
+      "char_length": 249,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00484",
+      "text_id": "TEXT_345957FF1539",
+      "text": "Belt Conveyor CV-101 annual gearbox oil change and drive inspection. Darin gearbox. Replace oil with approved grade. Inspect coupling and guard condition. Check brake adjustment. Verify all safety switches and interlocks operational.",
+      "split": "train",
+      "word_count": 32,
+      "char_length": 233,
+      "text_frequency": 2,
+      "richness_score": 3,
+      "sample_bucket": "medium__low_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00590",
+      "text_id": "TEXT_8CE687D0BBC0",
+      "text": "cENTRIFUGAL pUMP p-201 BEARING TEMPERATURE HIGH ALARM DRIVE END. tEMPERATURE 262 DEGc ABOVE BASELINE. Remove bearing housing end cover. Measure bearing clearance. Replace worn bearing. Re-grease per lubrication schedule. Monitor temperature for 2 hours post start.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 264,
+      "text_frequency": 3,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01094",
+      "text_id": "TEXT_3121979C084F",
+      "text": "Ultrafiltration Unit UF-01 integrity test failure on mοdule 266. Hοllow fibre breach detected. Isolate and replace failed membrane module. Perform post replacement integrity test with pressurised air decay method. Verify rejection and flux within specification.",
+      "split": "train",
+      "word_count": 35,
+      "char_length": 261,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01215",
+      "text_id": "TEXT_871D92DB74F0",
+      "text": "Extruder EX-01 annual screw and barrel wear inspection. Remove screw. Measure screw flight wear prοfile against original drawing. Replace screw if worn beyοnd tolerance. Measure barrel bore wear. Replace barrel liner if required.",
+      "split": "dev",
+      "word_count": 33,
+      "char_length": 229,
+      "text_frequency": 2,
+      "richness_score": 3,
+      "sample_bucket": "medium__low_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00272",
+      "text_id": "TEXT_83A9208318CF",
+      "text": "Belt Conveyor CV-201 annual gearbox oil change and drive inspection.",
+      "split": "train",
+      "word_count": 10,
+      "char_length": 68,
+      "text_frequency": 27,
+      "richness_score": 2,
+      "sample_bucket": "short__medium_repeat__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01722",
+      "text_id": "TEXT_349DAC6188E0",
+      "text": "Motor M-04 six-monthly insulation resistance test and bearing gerase replenishment. IR test all three phases and record. Grease drive end and non-drive end bearings per lubrication schedule. Check terminal connections for heat damage. Document results.",
+      "split": "test",
+      "word_count": 35,
+      "char_length": 252,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01894",
+      "text_id": "TEXT_4E776CB865E6",
+      "text": "Belt Cοnveyοr CV-01 blοcked chute. Material buildup causing belt overload trip.",
+      "split": "dev",
+      "word_count": 11,
+      "char_length": 79,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "short__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01481",
+      "text_id": "TEXT_596DDEF28C16",
+      "text": "dryer dry-02 vacuum cannot reach target 75 mbar. air ingress suspected from inspection port gasket. Pressure test dryer vessel wth nitrogen to identify air ingress. Replace failed gasket on inspection port. Test all other flanges. Verify vacuum level achieved after repair.",
+      "split": "train",
+      "word_count": 41,
+      "char_length": 273,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "long__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01808",
+      "text_id": "TEXT_AD19FB58DB5C",
+      "text": "Belt Conveyor CV-201 drive pulley lagging worn. Belt slipping under load. Isolate conveyor. Remove drive pulley lagging. Clean pulley surface. Apply new ceramic lagging using approved adhesive. Cure befoe return to service. Verify belt tension.",
+      "split": "train",
+      "word_count": 35,
+      "char_length": 244,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01754",
+      "text_id": "TEXT_C5A58AC20EE5",
+      "text": "Compressor K-01 annual overhaul per OEM schedule. Vlve inspection, oil change and performance test. Disassemble suction and discharge valve assemblies. Replace valve plates and springs. Change lube oil and filters. Check coupling and alignment. Performance test.",
+      "split": "train",
+      "word_count": 36,
+      "char_length": 262,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01408",
+      "text_id": "TEXT_85B7198BD265",
+      "text": "Distillation Column DC-01 flooding indicated by differential pressure 108 mbar above normal 77 mbar. Open column manways. Inspect trrays 5 to 11 for fouling, damage and downcomer blockage. Clean trays with high pressure water. Inspect weir heights.",
+      "split": "train",
+      "word_count": 37,
+      "char_length": 248,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01797",
+      "text_id": "TEXT_20081D62CB20",
+      "text": "Dosing Pump DOS-101 chemical tank low level alarm. 9% level. Production impact if not replenished. Notify Operations To Arrange Chemical Delivery. Check Dosing System Isolation Valves In Correct Position. Prime Dosing Head After Tank Fill. Verify Dosing Rate On Restart.",
+      "split": "test",
+      "word_count": 40,
+      "char_length": 270,
+      "text_frequency": 8,
+      "richness_score": 4,
+      "sample_bucket": "medium__medium_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01785",
+      "text_id": "TEXT_FC41ABBE0CF9",
+      "text": "crystalliser cr-01 annual internal inspection and agitator overhaul. drain vessel. open manways. internal inspection for scaling and corrosion. replace agitator mechanical seal and bearings. check jacket integrity. inspect baffles.",
+      "split": "dev",
+      "word_count": 29,
+      "char_length": 231,
+      "text_frequency": 1,
+      "richness_score": 3,
+      "sample_bucket": "medium__single__medium_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00137",
+      "text_id": "TEXT_4AF87AD3828D",
+      "text": "belt conveyor cv-101 belt mistracking causing spillage and belt edge damage.",
+      "split": "train",
+      "word_count": 11,
+      "char_length": 76,
+      "text_frequency": 1,
+      "richness_score": 1,
+      "sample_bucket": "short__single__low_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00669",
+      "text_id": "TEXT_A2C63898FDDA",
+      "text": "Screw Conveyοr SC-02 end bearing failure. Screw shaft vibratiοn detected. Remove end bearing housing. Replace worn bearing. Inspect shaft journal for scoring. Check shaft alignment. Grease bearing per lubrication schedule. Trial run before loading.",
+      "split": "dev",
+      "word_count": 34,
+      "char_length": 248,
+      "text_frequency": 3,
+      "richness_score": 4,
+      "sample_bucket": "medium__low_repeat__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00540",
+      "text_id": "TEXT_8BE7EEE525F6",
+      "text": "Compressor K-01 high discharge temperature alarm. Discharge temp 80 degC exceeding trip setpοint.",
+      "split": "dev",
+      "word_count": 13,
+      "char_length": 97,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "short__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00472",
+      "text_id": "TEXT_58C686CD83BF",
+      "text": "Crystalliser CR-101 agitator overlοad. Motοr current 167.5 A. Suspected crystalline buildup οn impeller. Shutdown and open CR-101 manway. Remove crystalline deposit from impeller and baffles using EDTA solvent wash. Inspect impeller blades for damage. Reassemble and verify torque.",
+      "split": "train",
+      "word_count": 38,
+      "char_length": 281,
+      "text_frequency": 1,
+      "richness_score": 4,
+      "sample_bucket": "medium__single__high_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_00644",
+      "text_id": "TEXT_49F59BFE6498",
+      "text": "HVAC Unit HV-201 annual AHU inspection including ductwork and damper verification.",
+      "split": "train",
+      "word_count": 11,
+      "char_length": 82,
+      "text_frequency": 24,
+      "richness_score": 1,
+      "sample_bucket": "short__medium_repeat__low_richness"
+    }
+  },
+  {
+    "data": {
+      "annotation_id": "GOLD_MWO_01663",
+      "text_id": "TEXT_4024A68C10A3",
+      "text": "CENTRIFUGE CF-02 ANNUAL FULL OVERHAUL INCLUDING SPINDLE BEARING REPLACEMENT. Full disassembly. Replace spindle bearings. Inspect basket for fatigue cracks. Replace all seals. Reassemble, balance basket, and perform no-load and loaded test run.",
+      "split": "dev",
+      "word_count": 32,
+      "char_length": 243,
+      "text_frequency": 2,
+      "richness_score": 3,
+      "sample_bucket": "medium__low_repeat__medium_richness"
+    }
+  }
+]
